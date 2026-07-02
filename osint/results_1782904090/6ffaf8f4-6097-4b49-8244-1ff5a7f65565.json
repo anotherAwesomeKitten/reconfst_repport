@@ -1,0 +1,21 @@
+{
+  "id": "6ffaf8f4-6097-4b49-8244-1ff5a7f65565",
+  "name": "Sync an extension with Kavkom API by ID",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "POST",
+  "url": "{{baseUrl}}/v1/kavkom/:id/extension",
+  "queryParams": [],
+  "headerData": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}

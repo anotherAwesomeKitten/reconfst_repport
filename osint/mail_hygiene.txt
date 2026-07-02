@@ -1,0 +1,15 @@
+Domain: kavkom.com
+
+TXT records:
+  "verify=zzEqQFxbgT3jEy7rkOFGGmy1ara4BbLKo8w1DeF5valTW74b7ZIFQlJpI741zlxjfxPY4MGc5nPQvTIdpIbqHBLk1IeH0QtQzH9t"
+  "v=spf1 include:spf.protection.outlook.com v=spf1 include:mx.ovh.com include:25685107.spf03.hubspotemail.net -all"
+  "88373788EE1BFCD21B03CAB976FC463DCB0FAC51"
+  "MS=F7CAD78A7339B85D17B1EE8585D28870E028DEEA"
+  "google-site-verification=MoErTCA0U5Eth-MXSQVpsVVhBuUe8vVZ0zTzeUamCtE"
+  "google-site-verification=cZGwJ9Vzem7i9XEZ9LW5m5dRQI0HUy3ZH-uS5vUmGLc"
+  "hubspot-developer-verification=YWVkMWNkZWEtMGU2Ni00Mjk1LWJiMTgtOGExNjMwYjY5NGQ3"
+  "zone-ownership-verification-373d11e4656faebe36d2fac9118d5f8a4f8d2ee5fe2d2b6c638ca1cb7ef93682"
+  "verify=UVmbukoGMaPjNNJa1qQSdZSOpZL5AjXkJHoIglMgBfxXdy17FszxcpM1pMeV1w0f1r3H74wFRNy5NmO6SwCyVXlaRMRtNQ7sbaTj"
+
+DMARC record:
+  "v=DMARC1; p=none;"

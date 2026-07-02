@@ -1,0 +1,17 @@
+{
+  "id": "0cdf5722-cd08-47ac-b953-2dce23cde54a",
+  "name": "Get extensions for the authenticated user's organization",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "GET",
+  "url": "{{baseUrl}}/v1/kavkom/extensions",
+  "queryParams": [],
+  "headerData": [
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}

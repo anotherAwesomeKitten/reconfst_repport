@@ -1,0 +1,4 @@
+email.kavkom.com
+get.kavkom.com
+news.kavkom.com
+www.kavkom.com

@@ -1,0 +1,95 @@
+/home/kitten/Documents/reconftw/modules/utils.sh: line 423: /home/kitten/Tools/msftrecon/venv/bin/python3: No such file or directory
+Traceback (most recent call last):
+  File "/home/kitten/Tools/EmailHarvester/EmailHarvester.py", line 262, in <module>
+    app = EmailHarvester(userAgent, args.proxy)
+  File "/home/kitten/Tools/EmailHarvester/EmailHarvester.py", line 101, in __init__
+    for f in os.listdir(path):
+             ~~~~~~~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'plugins/'
+Traceback (most recent call last):
+  File "/home/kitten/.local/bin/porch-pirate", line 145, in <module>
+    collections = json.loads(porchpirate.collections(w))
+  File "/home/kitten/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/kitten/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kitten/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  File "/home/kitten/Tools/SwaggerSpy/swaggerspy.py", line 52
+    	'possible_Creds' : r'(?i)(" \
+    	                 ^
+SyntaxError: invalid syntax
+{"level":"info-0","ts":"2026-06-16T11:03:04-08:00","logger":"trufflehog","msg":"running source","source_manager_worker_id":"VmnBP","with_units":true}
+{"level":"info-0","ts":"2026-06-16T11:03:04-08:00","logger":"trufflehog","msg":"finished scanning","chunks":1,"bytes":2887,"verified_secrets":0,"unverified_secrets":0,"scan_duration":"1.768427ms","trufflehog_version":"dev","verification_caching":{"Hits":0,"Misses":0,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":0}}
+{"level":"info-0","ts":"2026-06-16T11:03:06-08:00","logger":"trufflehog","msg":"running source","source_manager_worker_id":"zaxS8","with_units":true}
+{"level":"info-0","ts":"2026-06-16T11:03:06-08:00","logger":"trufflehog","msg":"finished scanning","chunks":0,"bytes":0,"verified_secrets":0,"unverified_secrets":0,"scan_duration":"1.019474ms","trufflehog_version":"dev","verification_caching":{"Hits":0,"Misses":0,"HitsWasted":0,"AttemptsSaved":0,"VerificationTimeSpentMS":0}}
+2026/06/16 11:03:30 failed to query row: read tcp 10.2.0.2:42048->91.199.212.73:5432: read: connection reset by peer
+[proxychains] DLL init: proxychains-ng 4.17
+
+▄▀▀▀▀▄    ▄▀▀▀▀▄   ▄▀▀▀█▀▀▄  ▄▀▀█▄   ▄▀▀▀█▀▀▄  ▄▀▀▀▀▄   ▄▀▀▄▀▀▀▄ 
+█         █      █ █    █  ▐ ▐ ▄▀ ▀▄ █    █  ▐ █      █ █   █   █ 
+█    ▀▄▄  █      █ ▐   █       █▄▄▄█ ▐   █     █      █ ▐  █▀▀█▀  
+█     █ █ ▀▄    ▄▀    █       ▄▀   █    █      ▀▄    ▄▀  ▄▀    █  
+▐▀▄▄▄▄▀ ▐   ▀▀▀▀    ▄▀       █   ▄▀   ▄▀         ▀▀▀▀   █     █   
+▐                  █         ▐   ▐   █                  ▐     ▐   											
+
+
+[32m    > [33mBy @JosueEncinar
+[32m    > [33mVersion 1.1
+[32m    > [33mTool to generate DNS wordlists through permutations.
+
+[0m
+[i] Working in progress
+
+[proxychains] DLL init: proxychains-ng 4.17
+
+▄▀▀▀▀▄    ▄▀▀▀▀▄   ▄▀▀▀█▀▀▄  ▄▀▀█▄   ▄▀▀▀█▀▀▄  ▄▀▀▀▀▄   ▄▀▀▄▀▀▀▄ 
+█         █      █ █    █  ▐ ▐ ▄▀ ▀▄ █    █  ▐ █      █ █   █   █ 
+█    ▀▄▄  █      █ ▐   █       █▄▄▄█ ▐   █     █      █ ▐  █▀▀█▀  
+█     █ █ ▀▄    ▄▀    █       ▄▀   █    █      ▀▄    ▄▀  ▄▀    █  
+▐▀▄▄▄▄▀ ▐   ▀▀▀▀    ▄▀       █   ▄▀   ▄▀         ▀▀▀▀   █     █   
+▐                  █         ▐   ▐   █                  ▐     ▐   											
+
+
+[32m    > [33mBy @JosueEncinar
+[32m    > [33mVersion 1.1
+[32m    > [33mTool to generate DNS wordlists through permutations.
+
+[0m
+[i] Working in progress
+
+
+┌────────────────┐
+│  Scan Summary  │
+└────────────────┘
+  Queries executed : 1
+  Files scanned    : 32
+  Unique findings  : 0
+  Duration         : 15s
+
+  No secrets detected.
+
+[info] Report written to /home/kitten/Documents/reconftw/Recon/kavkom.com/osint/github_leaks.json
+usage: cloud_enum.py [-h] (-k KEYWORD | -kf KEYFILE) [-m MUTATIONS] [-b BRUTE]
+                     [-t THREADS] [-ns NAMESERVER] [-l LOGFILE] [-f FORMAT]
+                     [--disable-aws] [--disable-azure] [--disable-gcp] [-qs]
+cloud_enum.py: error: unrecognized arguments: -nsf /home/kitten/Tools/resolvers.txt
+
+▄▀▀▀▀▄    ▄▀▀▀▀▄   ▄▀▀▀█▀▀▄  ▄▀▀█▄   ▄▀▀▀█▀▀▄  ▄▀▀▀▀▄   ▄▀▀▄▀▀▀▄ 
+█         █      █ █    █  ▐ ▐ ▄▀ ▀▄ █    █  ▐ █      █ █   █   █ 
+█    ▀▄▄  █      █ ▐   █       █▄▄▄█ ▐   █     █      █ ▐  █▀▀█▀  
+█     █ █ ▀▄    ▄▀    █       ▄▀   █    █      ▀▄    ▄▀  ▄▀    █  
+▐▀▄▄▄▄▀ ▐   ▀▀▀▀    ▄▀       █   ▄▀   ▄▀         ▀▀▀▀   █     █   
+▐                  █         ▐   ▐   █                  ▐     ▐   											
+
+
+[32m    > [33mBy @JosueEncinar
+[32m    > [33mVersion 1.1
+[32m    > [33mTool to generate DNS wordlists through permutations.
+
+[0m
+[i] Working in progress
+

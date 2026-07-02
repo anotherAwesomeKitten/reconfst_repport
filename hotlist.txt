@@ -1,0 +1,10 @@
+356 www.kavkom.com
+328 kavkom.com
+110 help.kavkom.com
+30 app.kavkom.com
+12 api.kavkom.com
+10 msr.kavkom.com
+8 client.kavkom.com
+4 eye.news.kavkom.com
+2 lm-diams.kavkom.com
+2 ia.kavkom.com

@@ -1,0 +1,1 @@
+_autodiscover._tcp.kavkom.com [[35mSRV[0m] [[32mautodiscover.mail.ovh.net[0m] 

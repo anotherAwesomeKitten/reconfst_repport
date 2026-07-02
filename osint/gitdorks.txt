@@ -1,0 +1,33 @@
+[+] got 1 tokens and 30 dorks
+
+kavkom.com "token"  |  (20)  |  https://github.com/search?q=kavkom.com+%22token%22&s=indexed&type=Code&o=desc
+kavkom.com "password"  |  (2)  |  https://github.com/search?q=kavkom.com+%22password%22&s=indexed&type=Code&o=desc
+kavkom.com "secret"  |  (17)  |  https://github.com/search?q=kavkom.com+%22secret%22&s=indexed&type=Code&o=desc
+kavkom.com "passwd"  |  (0)  |  https://github.com/search?q=kavkom.com+%22passwd%22&s=indexed&type=Code&o=desc
+kavkom.com "username"  |  (2)  |  https://github.com/search?q=kavkom.com+%22username%22&s=indexed&type=Code&o=desc
+kavkom.com "key"  |  (27)  |  https://github.com/search?q=kavkom.com+%22key%22&s=indexed&type=Code&o=desc
+kavkom.com "apidocs"  |  (0)  |  https://github.com/search?q=kavkom.com+%22apidocs%22&s=indexed&type=Code&o=desc
+kavkom.com "appspot"  |  (0)  |  https://github.com/search?q=kavkom.com+%22appspot%22&s=indexed&type=Code&o=desc
+kavkom.com "auth"  |  (22)  |  https://github.com/search?q=kavkom.com+%22auth%22&s=indexed&type=Code&o=desc
+error: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting ; and we need wait 20s
+kavkom.com "aws_access"  |  (0)  |  https://github.com/search?q=kavkom.com+%22aws_access%22&s=indexed&type=Code&o=desc
+kavkom.com "config"  |  (9)  |  https://github.com/search?q=kavkom.com+%22config%22&s=indexed&type=Code&o=desc
+kavkom.com "credentials"  |  (12)  |  https://github.com/search?q=kavkom.com+%22credentials%22&s=indexed&type=Code&o=desc
+kavkom.com "dbuser"  |  (0)  |  https://github.com/search?q=kavkom.com+%22dbuser%22&s=indexed&type=Code&o=desc
+kavkom.com "ftp"  |  (16)  |  https://github.com/search?q=kavkom.com+%22ftp%22&s=indexed&type=Code&o=desc
+kavkom.com "login"  |  (16)  |  https://github.com/search?q=kavkom.com+%22login%22&s=indexed&type=Code&o=desc
+kavkom.com "mailchimp"  |  (13)  |  https://github.com/search?q=kavkom.com+%22mailchimp%22&s=indexed&type=Code&o=desc
+kavkom.com "mailgun"  |  (12)  |  https://github.com/search?q=kavkom.com+%22mailgun%22&s=indexed&type=Code&o=desc
+kavkom.com "mysql"  |  (13)  |  https://github.com/search?q=kavkom.com+%22mysql%22&s=indexed&type=Code&o=desc
+kavkom.com "pass"  |  (19)  |  https://github.com/search?q=kavkom.com+%22pass%22&s=indexed&type=Code&o=desc
+kavkom.com "pem private"  |  (0)  |  https://github.com/search?q=kavkom.com+%22pem+private%22&s=indexed&type=Code&o=desc
+kavkom.com "prod"  |  (23)  |  https://github.com/search?q=kavkom.com+%22prod%22&s=indexed&type=Code&o=desc
+kavkom.com "pwd"  |  (0)  |  https://github.com/search?q=kavkom.com+%22pwd%22&s=indexed&type=Code&o=desc
+kavkom.com "secure"  |  (16)  |  https://github.com/search?q=kavkom.com+%22secure%22&s=indexed&type=Code&o=desc
+kavkom.com "ssh"  |  (7)  |  https://github.com/search?q=kavkom.com+%22ssh%22&s=indexed&type=Code&o=desc
+kavkom.com "staging"  |  (12)  |  https://github.com/search?q=kavkom.com+%22staging%22&s=indexed&type=Code&o=desc
+kavkom.com "stg"  |  (15)  |  https://github.com/search?q=kavkom.com+%22stg%22&s=indexed&type=Code&o=desc
+kavkom.com "stripe"  |  (12)  |  https://github.com/search?q=kavkom.com+%22stripe%22&s=indexed&type=Code&o=desc
+kavkom.com "swagger"  |  (0)  |  https://github.com/search?q=kavkom.com+%22swagger%22&s=indexed&type=Code&o=desc
+kavkom.com "testuser"  |  (0)  |  https://github.com/search?q=kavkom.com+%22testuser%22&s=indexed&type=Code&o=desc
+kavkom.com "jdbc"  |  (0)  |  https://github.com/search?q=kavkom.com+%22jdbc%22&s=indexed&type=Code&o=desc

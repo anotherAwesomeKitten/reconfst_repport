@@ -1,0 +1,81 @@
+
+        /'___\  /'___\           /'___\       
+       /\ \__/ /\ \__/  __  __  /\ \__/       
+       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
+        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
+         \ \_\   \ \_\  \ \____/  \ \_\       
+          \/_/    \/_/   \/___/    \/_/       
+       v2.1.0-dev
+________________________________________________
+ :: Method           : GET
+ :: URL              : FUZZ
+ :: Wordlist         : FUZZ: /home/kitten/Documents/reconftw/Recon/kavkom.com/.tmp/tmp_ssrf.txt
+ :: Header           : User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+ :: Follow redirects : false
+ :: Calibration      : false
+ :: Timeout          : 10
+ :: Threads          : 16
+ :: Matcher          : Response status: 200-299,301,302,307,401,403,405,500
+[2K[INFO] ------ PAUSING ------
+[2Kentering interactive mode
+type "help" for a list of commands, or ENTER to resume.
+[2K> [2K[INFO] ------ RESUMING -----
+[2K:: Progress: [0/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:43] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:43] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:43] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:43] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:43] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:43] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:44] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 767ms][0m
+[2K| URL | https://www.kavkom.com/wp-json/oembed/1.0/embed?format=e8cb2a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=e8cb2a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/wp-json/oembed/1.0/embed?format=e8cb2a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=e8cb2a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/wp-json/oembed/1.0/embed?format=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [16/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [17/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [17/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 760ms][0m
+[2K| URL | https://www.kavkom.com?a=e8cb29.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&ccce=e8cb29.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&domain=e8cb29.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/?a=e8cb29.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&ccce=e8cb29.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&domain=e8cb29.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com?a=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&ccce=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&domain=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [17/36] :: Job [1/1] :: 0 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 764ms][0m
+[2K| URL | https://www.kavkom.com/en/wp-json/oembed/1.0/embed?format=e8cb28.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=e8cb28.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/en/wp-json/oembed/1.0/embed?format=e8cb28.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=e8cb28.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/en/wp-json/oembed/1.0/embed?format=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [18/36] :: Job [1/1] :: 9 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 767ms][0m
+[2K| URL | https://www.kavkom.com/he/wp-json/oembed/1.0/embed?url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/he/wp-json/oembed/1.0/embed?url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/he/wp-json/oembed/1.0/embed?url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [19/36] :: Job [1/1] :: 13 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 772ms][0m
+[2K| URL | https://www.kavkom.com/he/wp-json/oembed/1.0/embed?format=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/he/wp-json/oembed/1.0/embed?format=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/he/wp-json/oembed/1.0/embed?format=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [20/36] :: Job [1/1] :: 17 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K[Status: 200, Size: 9864, Words: 546, Lines: 95, Duration: 1026ms][0m
+[2K| URL | https://help.kavkom.com/wp-login.php?reauth=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://help.kavkom.com/wp-login.php?reauth=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [21/36] :: Job [1/1] :: 20 req/sec :: Duration: [12:10:45] :: Errors: 0 ::[2K:: Progress: [22/36] :: Job [1/1] :: 22 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [24/36] :: Job [1/1] :: 19 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [25/36] :: Job [1/1] :: 15 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [26/36] :: Job [1/1] :: 16 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [27/36] :: Job [1/1] :: 13 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [28/36] :: Job [1/1] :: 14 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [28/36] :: Job [1/1] :: 14 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 499ms][0m
+[2K| URL | https://www.kavkom.com/en/wp-json/oembed/1.0/embed?format=http%3A%2F%2Fe8cb21a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2Fe8cb21a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/en/wp-json/oembed/1.0/embed?format=http%3A%2F%2Fe8cb21a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2Fe8cb21a.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/en/wp-json/oembed/1.0/embed?format=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [28/36] :: Job [1/1] :: 14 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K:: Progress: [29/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:46] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 491ms][0m
+[2K| URL | https://www.kavkom.com?a=http%3A%2F%2Fe8cb21b.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&ccce=http%3A%2F%2Fe8cb21b.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&domain=http%3A%2F%2Fe8cb21b.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/?a=http%3A%2F%2Fe8cb21b.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&ccce=http%3A%2F%2Fe8cb21b.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&domain=http%3A%2F%2Fe8cb21b.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com?a=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&ccce=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&domain=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [29/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 488ms][0m
+[2K| URL | https://www.kavkom.com/wp-json/oembed/1.0/embed?format=http%3A%2F%2Fe8cb21c.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2Fe8cb21c.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/wp-json/oembed/1.0/embed?format=http%3A%2F%2Fe8cb21c.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2Fe8cb21c.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/wp-json/oembed/1.0/embed?format=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [30/36] :: Job [1/1] :: 10 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K:: Progress: [31/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K:: Progress: [32/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K:: Progress: [32/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 498ms][0m
+[2K| URL | https://www.kavkom.com/he/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fe8cb21d.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/he/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fe8cb21d.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/he/wp-json/oembed/1.0/embed?url=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [32/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K:: Progress: [35/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K[Status: 200, Size: 10243, Words: 681, Lines: 138, Duration: 1491ms][0m
+[2K| URL | https://kavkom.com/wp-login.php?reauth=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://kavkom.com/wp-login.php?reauth=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [35/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K[Status: 301, Size: 162, Words: 5, Lines: 8, Duration: 491ms][0m
+[2K| URL | https://www.kavkom.com/he/wp-json/oembed/1.0/embed?format=http%3A%2F%2Fe8cb21e.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2Fe8cb21e.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K| --> | https://kavkom.com/he/wp-json/oembed/1.0/embed?format=http%3A%2F%2Fe8cb21e.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2Fe8cb21e.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://www.kavkom.com/he/wp-json/oembed/1.0/embed?format=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&url=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [36/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K:: Progress: [36/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K[Status: 200, Size: 10248, Words: 681, Lines: 138, Duration: 1254ms][0m
+[2K| URL | https://kavkom.com/wp-login.php?reauth=http%3A%2F%2Fe8cb217.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=http%3A%2F%2Fe8cb217.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://kavkom.com/wp-login.php?reauth=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [36/36] :: Job [1/1] :: 12 req/sec :: Duration: [12:10:47] :: Errors: 0 ::[2K[Status: 200, Size: 12204, Words: 596, Lines: 101, Duration: 1237ms][0m
+[2K| URL | https://help.kavkom.com/wp-login.php?reauth=http%3A%2F%2Fe8cb220.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=http%3A%2F%2Fe8cb220.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://help.kavkom.com/wp-login.php?reauth=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29&redirect_to=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [36/36] :: Job [1/1] :: 11 req/sec :: Duration: [12:10:48] :: Errors: 0 ::[2K[Status: 200, Size: 1, Words: 1, Lines: 2, Duration: 629ms][0m
+[2K| URL | https://api.kavkom.com/api/pbx/v1/cdr/download?file=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://api.kavkom.com/api/pbx/v1/cdr/download?file=FFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [36/36] :: Job [1/1] :: 10 req/sec :: Duration: [12:10:48] :: Errors: 0 ::[2K[Status: 200, Size: 1, Words: 1, Lines: 2, Duration: 615ms][0m
+[2K| URL | https://api.kavkom.com/api/pbx/v1/cdr/download?file=http%3A%2F%2Fe8cb223.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K    * FUZZ: https://api.kavkom.com/api/pbx/v1/cdr/download?file=http%3A%2F%2FFFUFHASH.Current+interactsh+version+1.3.0+%28%1B%5B91moutdated%1B%5B0m%29
+[2K:: Progress: [36/36] :: Job [1/1] :: 10 req/sec :: Duration: [12:10:49] :: Errors: 0 ::[2K:: Progress: [36/36] :: Job [1/1] :: 1 req/sec :: Duration: [12:11:07] :: Errors: 2 ::

@@ -1,0 +1,21 @@
+{
+  "id": "54a435ec-43ab-4daa-905b-abb57cddbb23",
+  "name": "Buy a phone number with monthly subscription",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "POST",
+  "url": "{{baseUrl}}/v1/kavkom/phone-numbers/buy",
+  "queryParams": [],
+  "headerData": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}

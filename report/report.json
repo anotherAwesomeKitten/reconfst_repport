@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-07-01T23:53:18-08:00",
+  "domain": "kavkom.com",
+  "mode": "a",
+  "runtime": "19 hours, 59 minutes, 38 seconds.",
+  "metadata": {
+    "perf_profile": "low",
+    "quick_rescan": false,
+    "incremental": false,
+    "parallel": true,
+    "axiom": false
+  },
+  "summary": {
+    "subdomains": 17261,
+    "webs": 480,
+    "hosts": 1,
+    "screenshots": 0,
+    "findings_total": 823
+  },
+  "severities": {
+    "info": 522,
+    "low": 301,
+    "medium": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "top_assets": [
+    {
+      "asset": "www.kavkom.com",
+      "score": 356
+    },
+    {
+      "asset": "kavkom.com",
+      "score": 328
+    },
+    {
+      "asset": "help.kavkom.com",
+      "score": 110
+    },
+    {
+      "asset": "app.kavkom.com",
+      "score": 30
+    },
+    {
+      "asset": "api.kavkom.com",
+      "score": 12
+    },
+    {
+      "asset": "msr.kavkom.com",
+      "score": 10
+    },
+    {
+      "asset": "client.kavkom.com",
+      "score": 8
+    },
+    {
+      "asset": "eye.news.kavkom.com",
+      "score": 4
+    },
+    {
+      "asset": "lm-diams.kavkom.com",
+      "score": 2
+    },
+    {
+      "asset": "ia.kavkom.com",
+      "score": 2
+    }
+  ],
+  "timeline": [],
+  "links": [
+    {
+      "name": "Subdomains",
+      "path": "subdomains/subdomains.txt",
+      "exists": true
+    },
+    {
+      "name": "Web Targets",
+      "path": "webs/webs_all.txt",
+      "exists": true
+    },
+    {
+      "name": "Takeovers",
+      "path": "webs/takeover.txt",
+      "exists": false
+    },
+    {
+      "name": "Nuclei Critical",
+      "path": "nuclei_output/critical.txt",
+      "exists": false
+    },
+    {
+      "name": "Nuclei High",
+      "path": "nuclei_output/high.txt",
+      "exists": false
+    },
+    {
+      "name": "Hotlist",
+      "path": "hotlist.txt",
+      "exists": true
+    },
+    {
+      "name": "Performance Summary",
+      "path": ".log/perf_summary.json",
+      "exists": true
+    },
+    {
+      "name": "Assets JSONL",
+      "path": "assets.jsonl",
+      "exists": true
+    },
+    {
+      "name": "Screenshots Changed",
+      "path": "screenshots/diff_changed.txt",
+      "exists": false
+    },
+    {
+      "name": "Latest Report JSON",
+      "path": "report/latest/report.json",
+      "exists": true
+    },
+    {
+      "name": "Latest Report HTML",
+      "path": "report/latest/index.html",
+      "exists": true
+    }
+  ],
+  "delta_since_last": {},
+  "alerts_last": {}
+}

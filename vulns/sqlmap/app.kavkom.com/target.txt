@@ -1,0 +1,1 @@
+https://app.kavkom.com/registration?gclid=FUZZ&language=FUZZ&source=FUZZ (GET)  # /home/kitten/Tools/sqlmap/sqlmap.py -m .tmp/tmp_sqli.txt -b -o --smart --batch --disable-coloring --random-agent --output-dir=vulns/sqlmap

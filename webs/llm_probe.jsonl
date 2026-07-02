@@ -1,0 +1,18 @@
+[proxychains] DLL init: proxychains-ng 4.17
+Error: no targets specified. Use --help for usage information
+Usage:
+  julius probe [targets...] [flags]
+
+Flags:
+      --augustus      Include Augustus generator configs in output
+  -f, --file string   Read targets from file
+  -h, --help          help for probe
+
+Global Flags:
+  -c, --concurrency int     Maximum concurrent probe requests per target (default 10)
+  -o, --output string       Output format (table, json, jsonl) (default "table")
+  -p, --probes-dir string   Override probe definitions directory
+  -q, --quiet               Suppress non-match output
+  -t, --timeout int         HTTP timeout in seconds (default 5)
+  -v, --verbose             Verbose output
+

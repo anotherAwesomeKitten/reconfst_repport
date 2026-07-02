@@ -1,0 +1,22 @@
+{
+  "id": "a2179696-fb1b-455e-8409-b598719e06dd",
+  "name": "Get users with setter and closer roles for a specific organization",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "GET",
+  "url": "{{baseUrl}}/v1/kavkom/users?filter=all",
+  "queryParams": [
+    {
+      "key": "filter",
+      "value": "all"
+    }
+  ],
+  "headerData": [
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[*] Domain: kavkom.com
+[*] Is subdomain: False
+[*] DNS Server: 46.105.206.200
+[*] SPF record: v=spf1 include:spf.protection.outlook.com v=spf1 include:mx.ovh.com include:25685107.spf03.hubspotemail.net -all
+[*] SPF all record: -all
+[*] SPF DNS query count: 3
+[*] DMARC record: v=DMARC1; p=none;
+[*] Found DMARC policy: none
+[*] No DMARC pct found.
+[*] No DMARC aspf found.
+[*] No DMARC subdomain policy found.
+[*] No DMARC forensics report location found.
+[*] No DMARC aggregate report location found.
+[?] No known DKIM selectors enumerated on kavkom.com.
+[-] Spoofing might be possible (Mailbox dependent) for kavkom.com.
+

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>reconFTW Report - kavkom.com</title>
+  <style>
+    :root{--bg:#0b1320;--card:#111c2d;--text:#e8f0ff;--muted:#9ab0cc;--acc:#40c4ff;--ok:#32d583;--warn:#fdb022;--bad:#f97066}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,sans-serif;background:linear-gradient(160deg,#0b1320,#0f1e35);color:var(--text)}
+    .wrap{max-width:1100px;margin:0 auto;padding:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .card{background:var(--card);border:1px solid #1b2a44;border-radius:14px;padding:14px}
+    h1,h2{margin:.2rem 0 .6rem}
+    .muted{color:var(--muted);font-size:.92rem}
+    .kpi{font-size:1.6rem;font-weight:700}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px;border-bottom:1px solid #213451;text-align:left;font-size:.93rem}
+    a{color:var(--acc);text-decoration:none}
+    .sev{display:flex;gap:10px;flex-wrap:wrap}
+    .pill{padding:4px 10px;border-radius:999px;background:#15243b}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>reconFTW Consolidated Report</h1>
+    <div class="muted" id="meta"></div>
+    <div class="grid" id="kpis"></div>
+    <h2>Severities</h2>
+    <div class="sev" id="severities"></div>
+    <h2>Top Assets</h2>
+    <div class="card"><table><thead><tr><th>Asset</th><th>Score</th></tr></thead><tbody id="topAssets"></tbody></table></div>
+    <h2>Delta Since Last Run</h2>
+    <div class="sev" id="delta"></div>
+    <h2>Timeline</h2>
+    <div class="card"><table><thead><tr><th>Timestamp</th><th>Level</th><th>Function</th><th>Message</th></tr></thead><tbody id="timeline"></tbody></table></div>
+    <h2>Quick Links</h2>
+    <div class="card"><table><thead><tr><th>Name</th><th>Path</th></tr></thead><tbody id="links"></tbody></table></div>
+  </div>
+  <script>
+    const REPORT = {"generated_at":"2026-07-01T23:53:18-08:00","domain":"kavkom.com","mode":"a","runtime":"19 hours, 59 minutes, 38 seconds.","metadata":{"perf_profile":"low","quick_rescan":false,"incremental":false,"parallel":true,"axiom":false},"summary":{"subdomains":17261,"webs":480,"hosts":1,"screenshots":0,"findings_total":823},"severities":{"info":522,"low":301,"medium":0,"high":0,"critical":0},"top_assets":[{"asset":"www.kavkom.com","score":356},{"asset":"kavkom.com","score":328},{"asset":"help.kavkom.com","score":110},{"asset":"app.kavkom.com","score":30},{"asset":"api.kavkom.com","score":12},{"asset":"msr.kavkom.com","score":10},{"asset":"client.kavkom.com","score":8},{"asset":"eye.news.kavkom.com","score":4},{"asset":"lm-diams.kavkom.com","score":2},{"asset":"ia.kavkom.com","score":2}],"timeline":[],"links":[{"name":"Subdomains","path":"subdomains/subdomains.txt","exists":true},{"name":"Web Targets","path":"webs/webs_all.txt","exists":true},{"name":"Takeovers","path":"webs/takeover.txt","exists":false},{"name":"Nuclei Critical","path":"nuclei_output/critical.txt","exists":false},{"name":"Nuclei High","path":"nuclei_output/high.txt","exists":false},{"name":"Hotlist","path":"hotlist.txt","exists":true},{"name":"Performance Summary","path":".log/perf_summary.json","exists":true},{"name":"Assets JSONL","path":"assets.jsonl","exists":true},{"name":"Screenshots Changed","path":"screenshots/diff_changed.txt","exists":false},{"name":"Latest Report JSON","path":"report/latest/report.json","exists":true},{"name":"Latest Report HTML","path":"report/latest/index.html","exists":true}],"delta_since_last":{},"alerts_last":{}};
+    const s = REPORT.summary || {};
+    const sev = REPORT.severities || {};
+    document.getElementById('meta').textContent =
+      "Domain: " + (REPORT.domain||"n/a") + " | Mode: " + (REPORT.mode||"n/a") + " | Runtime: " + (REPORT.runtime||"n/a") + " | Generated: " + (REPORT.generated_at||"");
+    const kpis = [
+      ["Subdomains", s.subdomains||0],["Webs", s.webs||0],["Hosts", s.hosts||0],["Screenshots", s.screenshots||0],["Findings", s.findings_total||0]
+    ];
+    document.getElementById('kpis').innerHTML = kpis.map(([k,v]) => '<div class="card"><div class="muted">'+k+'</div><div class="kpi">'+v+'</div></div>').join('');
+    document.getElementById('severities').innerHTML =
+      [["Critical",sev.critical||0],["High",sev.high||0],["Medium",sev.medium||0],["Low",sev.low||0],["Info",sev.info||0]]
+      .map(([k,v]) => '<span class="pill">'+k+': '+v+'</span>').join('');
+    document.getElementById('topAssets').innerHTML = (REPORT.top_assets||[]).map(x => '<tr><td>'+x.asset+'</td><td>'+x.score+'</td></tr>').join('') || '<tr><td colspan="2">No data</td></tr>';
+    const d = (REPORT.delta_since_last && REPORT.delta_since_last.deltas) ? REPORT.delta_since_last.deltas : {};
+    document.getElementById('delta').innerHTML =
+      [["New Subdomains",d.subdomains_new||0],["New Webs",d.webs_new||0],["New High",d.high_findings_new||0],["New Critical",d.critical_findings_new||0]]
+      .map(([k,v]) => '<span class="pill">'+k+': '+v+'</span>').join('');
+    document.getElementById('timeline').innerHTML = (REPORT.timeline||[]).slice(-40).reverse().map(x =>
+      '<tr><td>'+ (x.timestamp||'') +'</td><td>'+ (x.level||'') +'</td><td>'+ (x.function||'') +'</td><td>'+ (x.message||'') +'</td></tr>'
+    ).join('') || '<tr><td colspan="4">No data</td></tr>';
+    document.getElementById('links').innerHTML = (REPORT.links||[]).map(x => {
+      const mark = x.exists ? 'ok' : 'missing';
+      return '<tr><td>'+x.name+' ('+mark+')</td><td><a href="../'+x.path+'">'+x.path+'</a></td></tr>';
+    }).join('');
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "c92fb784-3f49-44c1-9cc2-986ac9dd8fc3",
+  "name": "Handle incoming call webhook from Kavkom",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "POST",
+  "url": "{{baseUrl}}/v1/kavkom/webhook",
+  "queryParams": [],
+  "headerData": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c7a676ec-5b7d-4b56-876a-eea625138bbe",
+  "name": "Update user assignments for extensions",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "PUT",
+  "url": "{{baseUrl}}/v1/kavkom/extensions/update-users",
+  "queryParams": [],
+  "headerData": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}

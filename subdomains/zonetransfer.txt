@@ -1,0 +1,8 @@
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.5-Ubuntu <<>> axfr kavkom.com @ns200.anycast.me.
+;; global options: +cmd
+; Transfer failed.
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.5-Ubuntu <<>> axfr kavkom.com @dns200.anycast.me.
+;; global options: +cmd
+; Transfer failed.

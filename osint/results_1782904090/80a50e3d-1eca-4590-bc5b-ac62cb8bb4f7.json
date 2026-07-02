@@ -1,0 +1,17 @@
+{
+  "id": "80a50e3d-1eca-4590-bc5b-ac62cb8bb4f7",
+  "name": "Cancel an extension subscription",
+  "data": null,
+  "auth": null,
+  "events": null,
+  "description": null,
+  "method": "POST",
+  "url": "{{baseUrl}}/v1/kavkom/extensions/:id/cancel-subscription",
+  "queryParams": [],
+  "headerData": [
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ]
+}
